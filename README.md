@@ -2,6 +2,8 @@
 
 A luxury interior design landing page — no framework, no build step, no dependencies.
 
+![Luxe Interiors — hero screenshot](screenshot.png)
+
 Luxe Interiors is a fully static, single-page site built for a high-end London design studio. It showcases portfolio work, client testimonials, and a serverless enquiry form, all delivered as three plain files. No npm, no bundler — open `index.html` and it runs.
 
 **Live Demo:** [homerdcn-tech.github.io/urban-waffle](https://homerdcn-tech.github.io/urban-waffle/)
